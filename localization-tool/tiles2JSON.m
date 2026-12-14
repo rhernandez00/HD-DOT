@@ -9,7 +9,7 @@ tilesUsedForMatch = getArgumentValue('tilesUsedForMatch',[13,15,16],varargin{:})
 
 json_dataOriginal = jsondecode(fileread(baseJSONFile));
 json_data = json_dataOriginal;
-addpath([pwd,'\functions']);
+addpath(fullfile(fileparts(mfilename('fullpath')), '..', 'functions'));
 
 filesPossible = {'cap','noCap'};
 

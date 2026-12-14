@@ -2,7 +2,7 @@ function transformCloudToRealWorld(cloudFile,propsFile,newCloudFile)
 %This functino loads the .mat file with some of the tiles located to
 %calculate the real world distance in the pointcloud and then transform the
 %distances in it. The file is saved as newCloudFile
-addpath([pwd,'\functions']);
+addpath(fullfile(fileparts(mfilename('fullpath')), '..', 'functions'));
 
 appProps = load(propsFile);
 appProps = appProps.appProps;
